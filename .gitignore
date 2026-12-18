@@ -1,0 +1,7 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+data/tmp/
+data/behaviour_metrics.csv
+dashboard.html
