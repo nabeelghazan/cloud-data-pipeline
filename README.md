@@ -1,5 +1,4 @@
-python3 - << 'EOF'
-readme = """# Cloud Data Pipeline (Airflow • PySpark • DuckDB • DevSecOps)
+Cloud Data Pipeline (Airflow • PySpark • DuckDB • DevSecOps)
 
 [https://github.com/nabeelghazan/cloud-data-pipeline/actions/workflows/ci.yml/badge.svg]
 
